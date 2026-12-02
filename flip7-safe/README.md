@@ -5,7 +5,7 @@
 | 文件 | 用途 |
 |---|---|
 | [1.4.1 正式签名 APK](outputs/v1.4.1/Screens-Flip7-Safe-1.4.1.apk) | 可覆盖同签名 1.4.0，SHA-256 为 `203c85250d7dfaaf1544ea63a553efc0a6945f0036702e4d375a854aea85fe02` |
-| [1.4.0 构建基线](outputs/device-export-2026-12-01/Flip7-Safe-f54d1efaf4bc.apk) | 原始 APK，构建时强制检查 SHA-256 |
+| [1.4.0 构建基线](outputs/v1.4.0/Screens-Flip7-Safe-1.4.0.apk) | 原始 APK，构建时强制检查 SHA-256 |
 | [1.4.1 补丁与测试](feature-1.4.1/) | Java、Shell、图标资源、DEX 入口补丁和打包工具 |
 | [1.1.1 维护源码](maintenance/source/) · [旧版归档](outputs/v1.1.1/) | 保留旧版复核和回滚所需资料 |
 | [交接记录](AGENTS.md) · [实机证据摘录](evidence/device-test.json) | 设备兼容性和历史验证范围 |

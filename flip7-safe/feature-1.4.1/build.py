@@ -15,7 +15,7 @@ import rotation_labels
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
-BASE = PROJECT / "outputs/device-export-2026-12-01/Flip7-Safe-f54d1efaf4bc.apk"
+BASE = PROJECT / "outputs/v1.4.0/Screens-Flip7-Safe-1.4.0.apk"
 OUTPUT = PROJECT / "outputs/v1.4.1/Screens-Flip7-Safe-1.4.1.apk"
 UNSIGNED_OUTPUT = OUTPUT.with_name(OUTPUT.stem + "-unsigned.apk")
 SDK = Path(os.environ.get("ANDROID_HOME") or os.environ.get("ANDROID_SDK_ROOT") or Path.home() / "Library/Android/sdk")
