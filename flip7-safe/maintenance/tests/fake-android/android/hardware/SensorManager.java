@@ -1,0 +1,1 @@
+package android.hardware; public class SensorManager {public static final int SENSOR_DELAY_UI=2;}

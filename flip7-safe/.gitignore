@@ -1,0 +1,8 @@
+/maintenance/private-signing/
+.DS_Store
+__pycache__/
+*.p12
+*.jks
+*.keystore
+store-password
+/outputs/v1.4.1/*-unsigned.apk

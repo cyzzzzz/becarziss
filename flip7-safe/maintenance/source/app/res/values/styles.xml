@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Flip7Safe.Light" parent="android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:colorAccent">@color/safe_light_accent</item>
+        <item name="android:windowBackground">@color/safe_light_background</item>
+        <item name="android:colorBackground">@color/safe_light_background</item>
+        <item name="android:textColorPrimary">@color/safe_light_text</item>
+        <item name="android:textColorSecondary">@color/safe_light_secondary</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/safe_light_background</item>
+    </style>
+    <style name="Theme.Flip7Safe.Dark" parent="android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:colorAccent">@color/safe_dark_accent</item>
+        <item name="android:windowBackground">@color/safe_dark_background</item>
+        <item name="android:colorBackground">@color/safe_dark_background</item>
+        <item name="android:textColorPrimary">@color/safe_dark_text</item>
+        <item name="android:textColorSecondary">@color/safe_dark_secondary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/safe_dark_background</item>
+    </style>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="safe_light_background">#F2F3F5</color>
+    <color name="safe_light_surface">#FFFFFF</color>
+    <color name="safe_light_text">#171A1F</color>
+    <color name="safe_light_secondary">#5B626D</color>
+    <color name="safe_light_accent">#1765CD</color>
+    <color name="safe_dark_background">#000000</color>
+    <color name="safe_dark_surface">#1C1F24</color>
+    <color name="safe_dark_text">#F0F1F4</color>
+    <color name="safe_dark_secondary">#B2B8C3</color>
+    <color name="safe_dark_accent">#A9CAFF</color>
+    <color name="safe_light_switch_thumb_on">#FFFFFF</color>
+    <color name="safe_light_switch_thumb_off">#FFFFFF</color>
+    <color name="safe_light_switch_track_on">#1765CD</color>
+    <color name="safe_light_switch_track_off">#656D78</color>
+    <color name="safe_dark_switch_thumb_on">#10264B</color>
+    <color name="safe_dark_switch_thumb_off">#E3E5E8</color>
+    <color name="safe_dark_switch_track_on">#A9CAFF</color>
+    <color name="safe_dark_switch_track_off">#5A606A</color>
+</resources>
